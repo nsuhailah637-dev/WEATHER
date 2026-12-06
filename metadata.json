@@ -1,0 +1,6 @@
+{
+  "name": "MyWeatherTrends",
+  "description": "National Weather Trend Dashboard for Malaysia featuring 12 MetMalaysia-profile stations, multi-year rainfall and temperature analytics, anomaly detection, and Gemini AI trend insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
